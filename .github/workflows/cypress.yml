@@ -1,6 +1,5 @@
 name: Cypress e2e Tests
-on: 
-  workflow_dispatch:
+on: [push]
 jobs:
   tests:
     runs-on: ubuntu-latest
